@@ -1,5 +1,8 @@
 ~ ᛉᚢᛞᚢᛁᛉᚱ ~
 
+~ ᛇ ~
+https://github.com/andujarleo/eihwaz
+
 ~ Programming language ~
 https://github.com/triadlang/triad-lang
 
