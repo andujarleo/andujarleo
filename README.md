@@ -1,16 +1,14 @@
-## Hi there 👋
+~ ᛉᚢᛞᚢᛁᛉᚱ ~
 
-<!--
-**andujarleo/andujarleo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+~ Programming language ~
+https://github.com/triadlang/triad-lang
 
-Here are some ideas to get you started:
+~ 👽 ~
+https://github.com/triadlang/TriadLang/tree/main/TriadLang
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+~ Wavement ~
+Wavement is the movement of waves. We have no objection to AI itself. 
+What we oppose is how companies control it and hide behind false narratives to justify their decisions.
+We oppose the use copyrighted art in AI, including appeals to fair use to justify using copyrighted works.
+
+👽 vs 🤖
