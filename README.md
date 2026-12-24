@@ -1,13 +1,13 @@
 ~ ᛉᚢᛞᚢᛁᛉᚱ ~
 
-~ ᛇ ~
+~ 👽 ~
 https://github.com/andujarleo/eihwaz
 
 ~ Programming language ~
 https://github.com/triadlang/triad-lang
 
-~ 👽 ~
-https://github.com/triadlang/TriadLang/tree/main/TriadLang
+~ ~ The Reality in Acoustic Dynamics Language ~ ~
+https://github.com/triadlang
 
 ~ Wavement ~
 Wavement is the movement of waves. We have no objection to AI itself. 
