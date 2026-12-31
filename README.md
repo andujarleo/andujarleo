@@ -1,9 +1,13 @@
-# ♰ʜᴇ ʀᴇᴀʟɪᴛʏ ɪɴ ᴀᴄᴏᴜꜱᴛɪᴄ ᴅʏɴᴀᴍɪᴄꜱ ʟᴀɴɢᴜᴀɢᴇ
-### ᴀ ʟᴀɴɢᴜᴀɢᴇ ʙᴇꜰᴏʀᴇ ᴜɴɪᴠᴇʀꜱᴇ, ʀᴇʟɪɢɪᴏɴ, ᴄᴏᴅᴇ, ᴡᴏʀᴅꜱ ᴀɴᴅ ꜱᴜᴘᴇʀꜰɪᴄɪᴀʟ ɪɴᴛᴇʀᴘʀᴇᴛᴀᴛɪᴏɴ
+# The Reality In Acoustic Dynamics Language
+### A language before Universe, Religion, Code, Words and Superficial Interpretation
 
-ᴄʀᴇᴀᴛᴏʀ ᴏ̈ᴜ̈ ᴀɴᴅ ᴛʀɪᴀᴅʟᴀɴɢ
+Creator ÖÜ and TriadLang
+
+♰
+
 
 <img width="2172" height="724" alt="Design sem nome" src="https://github.com/user-attachments/assets/dae863c1-000b-496e-9921-eb1cc3c980f9" />
+
 
 ---
 
